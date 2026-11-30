@@ -76,6 +76,9 @@ static info_lkp_t eaton_ats30_status_info[] = {
 
 /* EATON_ATS30 Snmp2NUT lookup table */
 static snmp_info_t eaton_ats30_mib[] = {
+
+	{ "device.cardtype", ST_FLAG_STRING, SU_INFOSIZE, NULL, "nm3", SU_FLAG_STATIC | SU_FLAG_ABSENT | SU_FLAG_OK, NULL },
+
 	/* device type: ats */
 	{ "device.type", ST_FLAG_STRING, SU_INFOSIZE, NULL, "ats", SU_FLAG_STATIC | SU_FLAG_ABSENT | SU_FLAG_OK, NULL },
 

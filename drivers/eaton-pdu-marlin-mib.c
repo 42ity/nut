@@ -298,6 +298,8 @@ static info_lkp_t marlin_device_count_info[] = {
 /* Snmp2NUT lookup table for Eaton Marlin MIB */
 static snmp_info_t eaton_marlin_mib[] = {
 
+	{ "device.cardtype", ST_FLAG_STRING, SU_INFOSIZE, NULL, "g2", SU_FLAG_STATIC | SU_FLAG_ABSENT | SU_FLAG_OK, NULL },
+
 	/* standard MIB items */
 	{ "device.description", ST_FLAG_STRING | ST_FLAG_RW, SU_INFOSIZE,
 		".1.3.6.1.2.1.1.1.0",

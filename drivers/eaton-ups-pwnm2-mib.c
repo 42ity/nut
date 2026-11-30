@@ -121,9 +121,9 @@ static info_lkp_t pw_pwr_info[] = {
 	{  10, "OL"        /* high efficiency */, NULL, NULL },
 	{  11, "BYPASS"    /* maintenanceBypass */, NULL, NULL },
 	{  11, "OL"        /* essMode */, NULL, NULL },
-	
+
 	{ 0, NULL, NULL, NULL }
-};             
+};
 
 /* FIXME: mapped to (experimental.)ups.type, but
  * should be output.source or ups.mode (need RFC)
@@ -344,6 +344,8 @@ static info_lkp_t pw_threshold_humidity_alarms_info[] = {
 /* Snmp2NUT lookup table */
 
 static snmp_info_t pw_mib[] = {
+
+	{ "device.cardtype", ST_FLAG_STRING, SU_INFOSIZE, NULL, "nm3", SU_FLAG_STATIC | SU_FLAG_ABSENT | SU_FLAG_OK, NULL },
 
 	/* standard MIB items */
 	{ "device.description", ST_FLAG_STRING | ST_FLAG_RW, SU_INFOSIZE, ".1.3.6.1.2.1.1.1.0", NULL, SU_FLAG_OK, NULL },

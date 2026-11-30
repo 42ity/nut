@@ -69,6 +69,8 @@ static info_lkp_t eaton_nlogic_outlet_type_info[] = {
 /* EATON_PDU_NLOGIC Snmp2NUT lookup table */
 static snmp_info_t eaton_pdu_nlogic_mib[] = {
 
+	{ "device.cardtype", ST_FLAG_STRING, SU_INFOSIZE, NULL, "g2", SU_FLAG_STATIC | SU_FLAG_ABSENT | SU_FLAG_OK, NULL },
+
 /* Data format:
  * { info_type, info_flags, info_len, OID, dfl, flags, oid2info },
  *
@@ -80,7 +82,6 @@ static snmp_info_t eaton_pdu_nlogic_mib[] = {
  *	flags: snmp-ups internal flags (FIXME: ...)
  *	oid2info: lookup table between OID and NUT values
  */
-
 
 /* standard MIB items; if the vendor MIB contains better OIDs for
  * this (e.g. with daisy-chain support), consider adding those here
